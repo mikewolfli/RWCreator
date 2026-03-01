@@ -1,0 +1,11 @@
+[package]
+name = "rwide"
+version = "0.1.0"
+edition = "2024"
+description = "IDE functionality for Rust Widgets"
+
+[dependencies]
+rwcore = { path = "../core" }
+rwui = { path = "../ui" }
+rwproject = { path = "../project" }
+serde_json = "1.0"

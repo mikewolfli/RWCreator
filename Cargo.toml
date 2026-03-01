@@ -1,0 +1,23 @@
+[package]
+name = "rwcreator"
+version = "0.1.0"
+edition = "2024"
+description = "Rust Widgets IDE - Native GUI development environment"
+homepage = "https://github.com/mikewolfli/rust-widgets"
+repository = "https://github.com/mikewolfli/rust-widgets"
+license = "MIT"
+
+[dependencies]
+rwcore = { path = "src/core" }
+rwui = { path = "src/ui" }
+rwide = { path = "src/ide" }
+rwproject = { path = "src/project" }
+serde_json = "1.0"
+
+[workspace]
+members = [
+    "src/core",
+    "src/ui",
+    "src/ide",
+    "src/project",
+]

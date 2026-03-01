@@ -1,0 +1,8 @@
+[package]
+name = "rwproject"
+version = "0.1.0"
+edition = "2024"
+description = "Project management for Rust Widgets IDE"
+
+[dependencies]
+rwcore = { path = "../core" }

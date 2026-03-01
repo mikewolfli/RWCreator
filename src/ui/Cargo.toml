@@ -1,0 +1,9 @@
+[package]
+name = "rwui"
+version = "0.1.0"
+edition = "2024"
+description = "UI components for Rust Widgets IDE"
+
+[dependencies]
+rwcore = { path = "../core" }
+serde_json = "1.0"
